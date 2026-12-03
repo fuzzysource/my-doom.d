@@ -81,7 +81,7 @@
                            ;;:weight 'regular
                            ))
 
-(setq doom-theme 'doom-henna)
+(setq doom-theme 'doom-feather-light)
 
 (use-package! yaml-mode
   :hook
@@ -188,8 +188,18 @@
                         :server-id 'phpantom_lsp))
   )
 
-
-
 (use-package! treesit-langs
   :config
   (treesit-langs-major-mode-setup))
+
+;; (custom-set-faces!
+;;   ;; corfu
+;;   '(corfu-current :background "#2a5db0" :foreground "white")
+;;   ;; company
+;;   '(company-tooltip-selection :background "#2a5db0" :foreground "white")
+;;   '(company-tooltip-common-selection :foreground "#ffe08a" :weight bold))
+
+(use-package! treesit-fold
+  :init
+  (global-treesit-fold-mode)
+  (global-treesit-fold-indicators-mode))

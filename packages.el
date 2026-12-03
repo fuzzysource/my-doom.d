@@ -54,3 +54,5 @@
 (package! treesit-langs
   :recipe (:host github
            :repo "emacs-tree-sitter/treesit-langs"))
+(package! treesit-fold
+  :recipe (:host github :repo "emacs-tree-sitter/treesit-fold"))

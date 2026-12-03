@@ -180,6 +180,7 @@
 
 (use-package! lsp-mode
   :config
+  (setq lsp-enable-dap-auto-configure nil)
   (add-to-list 'lsp-disabled-clients 'semgrep-ls)
   (add-to-list 'lsp-language-id-configuration '(php-mode . "php"))
   (lsp-register-client (make-lsp-client
